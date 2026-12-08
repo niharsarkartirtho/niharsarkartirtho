@@ -1,11 +1,3 @@
-<!--
-  HOW TO CUSTOMIZE
-  1. Search for YOUR_ and replace every placeholder (username, email, links).
-  2. Delete any section you don't need. Each section is separated by a "---".
-  3. Lines inside <!-- --> comments are hidden on GitHub. Uncomment them to use them.
-  4. Badge format: https://img.shields.io/badge/NAME-HEXCOLOR?style=for-the-badge&logo=LOGO&logoColor=white
-     (find logo names at https://simpleicons.org)
--->
  
 <h1 align="center">Hi 👋, I'm Tirtho</h1>
 <h3 align="center">Computer Science Student · Deep Learning Explorer · Software Engineer</h3>
@@ -54,6 +46,7 @@
 <!-- ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) -->
  
 **Databases**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
  
@@ -112,12 +105,12 @@ One or two sentences: what it does, who it is for, and one thing you are proud o
 ## 📊 GitHub Stats
  
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=niharsarkartirtho&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=niharsarkartirtho&layout=compact&hide_border=true" alt="Top languages" />
 </p>
  
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=niharsarkartirtho&hide_border=true" alt="GitHub streak" />
 </p>
  
 ---
